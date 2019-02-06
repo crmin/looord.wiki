@@ -11,3 +11,9 @@ Write patch notes after 2019.02.06 19:00 KST
   * ack를 제외한 모든 명령어를 raw text에서 embed로 변경 (더 예뻐짐)
   * muzzle 명령어에서 검색할 때 두 글자 이상의 경우에서만 찾도록 수정
   * status 명령어 추가: uptime, # of chats, # of commands 확인
+
+## 2019.02.06 23:00 KST
+* [ENG]
+  * Fix bug which share chat, command number data in all servers
+* [KOR]
+  * 채팅, 명령어 횟수가 모든 서버에서 공유되는 문제 수정
